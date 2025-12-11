@@ -1,0 +1,33 @@
+body {
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.colors {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(45deg, magenta, cyan);
+  border-radius: 0%;
+  animation: morph 2s infinite alternate ease-in-out;
+}
+
+@keyframes morph {
+  0% {
+    border-radius: 0%;
+    transform: rotate(0deg) scale(1);
+    filter: drop-shadow(0 0 10px magenta);
+  }
+  50% {
+    border-radius: 50%;
+    transform: rotate(180deg) scale(1.2);
+    filter: drop-shadow(0 0 20px cyan);
+  }
+  100% {
+    border-radius: 0%;
+    transform: rotate(360deg) scale(1);
+    filter: drop-shadow(0 0 10px magenta);
+  }
+}
